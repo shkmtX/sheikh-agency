@@ -110,6 +110,7 @@
             cursor: pointer;
             border: none;
             text-align: left;
+            width: 100%;
         }
 
         /* রয়্যাল গোল্ডেন বাটন */
@@ -137,7 +138,7 @@
             border-color: #fde047;
         }
 
-        /* প্রিমিয়াম নীল/পার্পল বাটন (Apps & Ti. Live) */
+        /* প্রিমিয়াম নীল/পার্পল বাটন (Apps & Ti. Live) */
         .btn-apps {
             background: linear-gradient(135deg, #2563eb, #1d4ed8);
             color: #ffffff;
@@ -158,6 +159,31 @@
         .btn-tilive:hover {
             transform: translateY(-2px);
             box-shadow: 0 10px 24px rgba(124, 58, 237, 0.45);
+        }
+
+        /* নতুন BoloU বাটন স্টাইল */
+        .btn-bolou {
+            background: linear-gradient(135deg, #ec4899, #f43f5e);
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-bolou:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(236, 72, 153, 0.5);
+        }
+
+        /* BoloU অ্যাপ লোগো স্টাইল */
+        .app-logo {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            object-fit: cover;
+            background: #ffffff;
+            padding: 2px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            flex-shrink: 0;
         }
 
         /* কপি বাটন */
@@ -262,6 +288,88 @@
             transform: scale(1.05);
         }
 
+        /* BoloU লাক্সারি এজেন্সি আইডি কার্ড */
+        .luxury-id-card {
+            background: linear-gradient(145deg, rgba(30, 27, 75, 0.9), rgba(9, 13, 22, 0.95));
+            border: 2px solid #f59e0b;
+            border-radius: 20px;
+            padding: 22px 18px;
+            margin-top: 22px;
+            box-shadow: 0 12px 35px rgba(245, 158, 11, 0.22), inset 0 0 20px rgba(250, 204, 21, 0.08);
+            position: relative;
+        }
+
+        .luxury-id-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #fde047;
+            margin-bottom: 14px;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .luxury-code-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: #050811;
+            border: 1.5px solid rgba(250, 204, 21, 0.6);
+            border-radius: 15px;
+            padding: 10px 12px 10px 18px;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .luxury-code-text {
+            font-size: 27px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            background: linear-gradient(90deg, #fef08a, #f59e0b, #fde047);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            cursor: pointer;
+            user-select: all;
+            transition: transform 0.2s ease;
+            flex: 1;
+            text-align: left;
+        }
+
+        .luxury-code-text:active {
+            transform: scale(0.95);
+        }
+
+        .luxury-copy-btn {
+            background: linear-gradient(135deg, #fde047, #f59e0b);
+            color: #0f172a;
+            border: none;
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .luxury-copy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.6);
+        }
+
+        .luxury-copy-btn:active {
+            transform: scale(0.95);
+        }
+
+        .tap-hint {
+            font-size: 11.5px;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+
         /* হোয়াটসঅ্যাপ সাপোর্ট সেকশন */
         .whatsapp-box {
             margin-top: 26px;
@@ -349,7 +457,7 @@
                         </span>
                         <span>➔</span>
                     </a>
-                    <button class="copy-btn" onclick="copyText('https://h5.schamet.com/webH5/agent/bind.html?companyId=385175', 'হোস্টিং লিংক কপি হয়েছে!')" title="লিংক কপি করুন">
+                    <button class="copy-btn" onclick="copyText('https://h5.schamet.com/webH5/agent/bind.html?companyId=385175', 'হোস্টিং লিংক কপি হয়েছে!')" title="লিংক কপি করুন">
                         <span>📋</span>
                         <span>Copy</span>
                     </button>
@@ -364,7 +472,7 @@
                         </span>
                         <span>➔</span>
                     </a>
-                    <button class="copy-btn" onclick="copyText('https://h5.schamet.com/webH5/inviteAgent/bind.html?companyId=385175', 'এজেন্ট লিংক কপি হয়েছে!')" title="লিংক কপি করুন">
+                    <button class="copy-btn" onclick="copyText('https://h5.schamet.com/webH5/inviteAgent/bind.html?companyId=385175', 'এজেন্ট লিংক কপি হয়েছে!')" title="লিংক কপি করুন">
                         <span>📋</span>
                         <span>Copy</span>
                     </button>
@@ -384,6 +492,16 @@
                     <span class="btn-left">
                         <span>🎥</span>
                         <span>Ti. Live এপস লিংক</span>
+                    </span>
+                    <span>➔</span>
+                </button>
+
+                <!-- ৫. BoloU Live Streaming বাটন + লোগো -->
+                <button class="main-btn btn-bolou" onclick="openPage('bolouPage')">
+                    <span class="btn-left">
+                        <!-- নিচের src="" এর ভেতর আপনার BoloU লোগোর ছবির ফাইল নাম (যেমন: bolou.png) বা লিংক বসিয়ে দিন -->
+                        <img src="bolou-logo.png" alt="BoloU" class="app-logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23ec4899%22/><text x=%2250%22 y=%2268%22 font-size=%2255%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>B</text></svg>'">
+                        <span>BoloU Live Streaming</span>
                     </span>
                     <span>➔</span>
                 </button>
@@ -407,8 +525,8 @@
                 <button class="back-btn" onclick="openPage('homePage')">⬅ ফিরে যান</button>
             </div>
             <div class="badge">Play Store Official Apps</div>
-            <h1>প্রয়োজনীয় অ্যাপস লিংক</h1>
-            <p class="tagline">নিচের অ্যাপগুলোতে চাপ দিয়ে সরাসরি প্লে স্টোর থেকে ডাউনলোড করুন</p>
+            <h1>প্রয়োজনীয় অ্যাপস লিংক</h1>
+            <p class="tagline">নিচের অ্যাপগুলোতে চাপ দিয়ে সরাসরি প্লে স্টোর থেকে ডাউনলোড করুন</p>
 
             <div class="link-list">
                 <!-- ১/ চ্যামেট -->
@@ -464,15 +582,44 @@
                 <div class="code-label">এজেন্সি বাইন্ড কোড (Agency Bind Code)</div>
                 <div class="code-box">
                     <span class="code-text">D42V4C</span>
-                    <button class="copy-code-btn" onclick="copyText('D42V4C', 'বাইন্ড কোড D42V4C কপি হয়েছে!')">📋 Copy</button>
+                    <button class="copy-code-btn" onclick="copyText('D42V4C', 'বাইন্ড কোড D42V4C কপি হয়েছে!')">📋 Copy</button>
                 </div>
+            </div>
+        </div>
+
+        <!-- ================= ৪. BoloU Live Streaming পেজ ================= -->
+        <div id="bolouPage" class="page">
+            <div style="text-align: left;">
+                <button class="back-btn" onclick="openPage('homePage')">⬅ ফিরে যান</button>
+            </div>
+            <div class="badge">✨ BoloU Official</div>
+            <h1>BoloU Live Streaming</h1>
+            <p class="tagline">নিচ থেকে অ্যাপস ডাউনলোড করুন এবং এজেন্সি আইডি কপি করে ব্যবহার করুন</p>
+
+            <!-- ১. BoloU Apps ডাউনলোড বাটন -->
+            <a href="https://bolou-chat.top/web/#/download" target="_blank" class="main-btn btn-bolou">
+                <span class="btn-left">
+                    <span>⬇️</span>
+                    <span>BoloU Apps ডাউনলোড করুন</span>
+                </span>
+                <span>➔</span>
+            </a>
+
+            <!-- ২. লাক্সারি এজেন্সি আইডি বক্স -->
+            <div class="luxury-id-card">
+                <div class="luxury-id-title">👑 এজেন্সি আইডি (Agency ID)</div>
+                <div class="luxury-code-wrapper">
+                    <span class="luxury-code-text" onclick="copyText('ee11o3', 'এজেন্সি আইডি ee11o3 কপি হয়েছে!')" title="কপি করতে চাপ দিন">ee11o3</span>
+                    <button class="luxury-copy-btn" onclick="copyText('ee11o3', 'এজেন্সি আইডি ee11o3 কপি হয়েছে!')">📋 কপি করুন</button>
+                </div>
+                <p class="tap-hint">💡 কোডের ওপর বা 'কপি করুন' বাটনে চাপ দিলেই কপি হবে</p>
             </div>
         </div>
 
     </div>
 
     <!-- কপি নোটিফিকেশন টোস্ট -->
-    <div id="toast" class="toast">কপি হয়েছে!</div>
+    <div id="toast" class="toast">কপি হয়েছে!</div>
 
     <script>
         // পেজ পরিবর্তনের ফাংশন
